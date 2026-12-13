@@ -827,6 +827,20 @@ html[lang=en] .bench .tab .t{line-height:1.2}
 @media(prefers-reduced-motion:reduce){.site-language .lang-choice,.ab-sticky-nav .ab-chip{transition:none}}
 
 </style>
+<style>
+/* Vietnamese module labels: keep complete titles on one line. */
+html[lang="vi"] .bench .tabs { display:grid; grid-template-columns:minmax(0,.75fr) minmax(0,1.2fr) minmax(0,1.13fr) minmax(0,1.02fr); }
+html[lang="vi"] .bench .tab { min-width:0; gap:.3rem; padding-inline:.4rem; }
+html[lang="vi"] .bench .tab .t { white-space:nowrap; font-size:clamp(.72rem,1.02vw,.86rem); }
+@media(max-width:1200px){
+ html[lang="vi"] .bench .tabs { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ html[lang="vi"] .bench .tab .t { font-size:.86rem; }
+}
+@media(max-width:620px){
+ html[lang="vi"] .bench .tabs { grid-template-columns:minmax(0,1fr); }
+ html[lang="vi"] .bench .tab .t { font-size:clamp(.7rem,3.15vw,.86rem); }
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#cong-cu">Bỏ qua, tới công cụ tính</a>
